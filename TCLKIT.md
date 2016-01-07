@@ -6,7 +6,7 @@ A Tclkit is a single-file executable that provides a complete Tcl and Tk runtime
 For pre-built files see the TclkitDownloads page.
 
 # Building from source
-See BuildingTclkit
+See [BuildingTclkit](BuildingTclkit)
 
 # License
 The Tclkit-specific sources are license free, they just have a copyright. Hold the author(s) harmless and any lawful use is permitted.
